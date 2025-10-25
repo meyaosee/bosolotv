@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bosolo TV - Accueil</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- === NAVBAR === -->
+  <nav class="navbar">
+    <div class="logo">🎥 Bosolo TV</div>
+
+    <div class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#">Accueil</a></li>
+      <li><a href="#mission">Notre mission</a></li>
+      <li><a href="#valeurs">Nos valeurs</a></li>
+       <li><a href="Actualités.html">Nos Actualités</a></li>
+      <li><a href="#" class="btn-compte">Compte</a></li>
+    </ul>
+  </nav>
+
+  
+  <!-- === POPUP FORMULAIRES === -->
+  <div class="modal-overlay" id="modalOverlay"></div>
+
+  <div class="modal" id="modalCompte">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+
+      <!-- FORMULAIRE INSCRIPTION -->
+      <form id="formInscription" class="form-compte active">
+        <h2>Créer un compte</h2>
+        <input type="text" id="nomInscription" placeholder="Nom complet" required>
+        <input type="email" id="emailInscription" placeholder="Adresse e-mail" required>
+        <input type="password" id="passInscription" placeholder="Mot de passe" required>
+        <button type="submit">S’inscrire</button>
+        <p>Déjà inscrit ? <a href="#" id="switchToLogin">Se connecter</a></p>
+      </form>
+      <!-- FORMULAIRE CONNEXION -->
+      <form id="formConnexion" class="form-compte">
+        <h2>Connexion</h2>
+        <input type="email" id="emailConnexion" placeholder="Adresse e-mail" required>
+        <input type="password" id="passConnexion" placeholder="Mot de passe" required>
+        <button type="submit">Se connecter</button>
+        <p>Pas encore de compte ? <a href="#" id="switchToSignup">Créer un compte</a></p>
+         <p> <a href="#" id="switchToSignup">connecter avec Google</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- === SLIDER / HERO === -->
+  <section class="hero">
+    <div class="slide active" style="background-image:url('plt.jpeg');"></div>
+    <div class="slide" style="background-image:url('pp.jpeg');"></div>
+    <div class="slide" style="background-image:url('bsl.jpeg');"></div>
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Bienvenue sur <span>Bosolo TV</span></h1>
+        <p id="changing-text">Planifiez vos passages à la télévision avec simplicité et professionnalisme.</p>
+        <a href="#" class="btn-main">Prendre un rendez-vous</a>
+      </div>
+      <div class="hero-image" id="heroImage">
+        <img src="sa.jpeg" alt="Patron de la chaîne TV">
+      </div>
+    </div>
+  </section>
+  
+<!-- OBJECTIFS -->
+<section id="objectifs" class="piliers">
+  <h2>🎯 Nos Objectifs</h2>
+  <div class="cards-container">
+    <div class="card-item"><div class="card-text"><h3>Informer</h3><p>Offrir des informations fiables et pertinentes.</p></div></div>
+    <div class="card-item"><div class="card-text"><h3>Éduquer</h3><p>Proposer des contenus pédagogiques et enrichissants.</p></div></div>
+    <div class="card-item"><div class="card-text"><h3>Divertir</h3><p>Fournir un divertissement créatif et engageant.</p></div></div>
+  </div>
+</section>
+
+<!-- === SECTION NOS VALEURS === -->
+<section id="valeurs" class="valeurs">
+  <h2>🌟 Nos Valeurs</h2>
+
+  <div class="valeur-item">
+    <div class="valeur-image">
+      <img src="pp.jpeg" alt="Transparence">
+    </div>
+    <div class="valeur-text">
+      <h3>Transparence</h3>
+      <p>Chez <strong>Bosolo TV</strong>, nous croyons en une communication ouverte et honnête.  
+      Nous valorisons la confiance entre notre équipe, nos invités et notre public, pour bâtir une relation durable et authentique.</p>
+    </div>
+  </div>
+
+  <div class="valeur-item reverse">
+    <div class="valeur-image">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80" alt="Innovation">
+    </div>
+    <div class="valeur-text">
+      <h3>Innovation</h3>
+      <p>Nous mettons la technologie au service de la créativité.  
+      Bosolo TV explore de nouvelles façons de raconter, filmer et partager le monde avec des solutions numériques modernes et interactives.</p>
+    </div>
+  </div>
+
+  <div class="valeur-item">
+    <div class="valeur-image">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80" alt="Excellence">
+    </div>
+    <div class="valeur-text">
+      <h3>Excellence</h3>
+      <p>Chaque émission, chaque production, chaque invité reflète notre exigence de qualité.  
+      Nous nous efforçons d’atteindre l’excellence dans tout ce que nous faisons, pour inspirer et impacter positivement notre audience.</p>
+    </div>
+  </div>
+
+  <div class="valeur-item reverse">
+    <div class="valeur-image">
+      <img src="plt.jpeg" alt="Proximité">
+    </div>
+    <div class="valeur-text">
+      <h3>Proximité</h3>
+      <p>Notre mission est de rester proche des réalités de notre communauté.  
+      Nous mettons en avant les voix locales, les talents émergents et les histoires qui comptent.</p>
+    </div>
+  </div>
+</section>
+
+<section id="piliers" class="piliers">
+  <h2>💼 Nos Piliers Fondamentaux</h2>
+  <div class="cards-container">
+    <div class="card-item"><div class="card-text"><h3>Leadership</h3><p>Guider nos équipes avec vision et excellence.</p></div></div>
+    <div class="card-item"><div class="card-text"><h3>Esprit d'équipe</h3><p>La collaboration est notre force principale.</p></div></div>
+    <div class="card-item"><div class="card-text"><h3>Responsabilité</h3><p>Agir avec intégrité et respect.</p></div></div>
+    <div class="card-item"><div class="card-text"><h3>Innovation continue</h3><p>Rester à la pointe pour offrir des expériences uniques.</p></div></div>
+  </div>
+</section>
+
+<!-- === SECTION INVESTIGATIONS === -->
+<section id="investigations" class="valeurs">
+  <h2>🕵️ Investigations Exclusives</h2>
+
+  <div class="valeur-item">
+    <div class="valeur-image">
+      <img src="inv.jpeg" alt="Enquête approfondie">
+    </div>
+    <div class="valeur-text">
+      <h3>Enquête Approfondie</h3>
+      <p>Nos équipes enquêtent avec rigueur pour révéler des vérités importantes et informer notre audience de manière transparente et fiable.</p>
+    </div>
+  </div>
+
+  <div class="valeur-item reverse">
+    <div class="valeur-image">
+      <img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=1000&q=80" alt="Analyse et Recherche">
+    </div>
+    <div class="valeur-text">
+      <h3>Analyse & Recherche</h3>
+      <p>Chaque dossier est minutieusement analysé et documenté, pour offrir des contenus d’investigation précis et engageants.</p>
+    </div>
+  </div>
+
+  <div class="valeur-item">
+    <div class="valeur-image">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80" alt="Reportages spéciaux">
+    </div>
+    <div class="valeur-text">
+      <h3>Reportages Spéciaux</h3>
+      <p>Nous plongeons au cœur des sujets les plus sensibles et d’actualité pour fournir des reportages exclusifs et impactants.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- === SECTION NOTRE VISION === -->
+<section id="vision" class="valeurs">
+  <h2>👁️ Notre Vision</h2>
+
+  <div class="valeur-item">
+    <div class="valeur-image">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80" alt="Vision stratégique">
+    </div>
+    <div class="valeur-text">
+      <h3>Vision Stratégique</h3>
+      <p>Nous aspirons à être la référence audiovisuelle qui inspire, informe et connecte les communautés à travers un contenu créatif, innovant et responsable.</p>
+    </div>
+  </div>
+
+  <div class="valeur-item reverse">
+    <div class="valeur-image">
+      <img src="plt.jpeg" alt="Innovation et impact">
+    </div>
+    <div class="valeur-text">
+      <h3>Innovation & Impact</h3>
+      <p>Nous souhaitons transformer l’expérience télévisuelle en combinant créativité, technologie et pertinence, pour marquer positivement nos spectateurs et la société.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- === SECTION NOTRE MISSION === -->
+<section id="mission" class="valeurs">
+  <h2>🎯 Notre Mission</h2>
+
+  <div class="valeur-item">
+    <div class="valeur-image">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80" alt="Mission">
+    </div>
+    <div class="valeur-text">
+      <h3>Informer & Connecter</h3>
+      <p>Notre mission est de fournir un contenu audiovisuel fiable, engageant et innovant qui informe notre public, stimule la réflexion et rapproche les communautés.</p>
+    </div>
+  </div>
+
+  <div class="valeur-item reverse">
+    <div class="valeur-image">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80" alt="Mission Engagement">
+    </div>
+    <div class="valeur-text">
+      <h3>Engagement & Excellence</h3>
+      <p>Nous nous engageons à offrir une qualité irréprochable dans chaque programme, en favorisant l’excellence, la transparence et l’innovation au service du public.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- === SECTION NOTRE AVENIR === -->
+<section id="avenir" class="valeurs">
+  <h2>🔮 Notre Avenir</h2>
+
+  <div class="valeur-item">
+    <div class="valeur-image">
+      <img src="blt.jpeg" alt="Avenir">
+    </div>
+    <div class="valeur-text">
+      <h3>Innovation Durable</h3>
+      <p>Nous visons à anticiper les tendances médiatiques et technologiques pour rester à la pointe, tout en contribuant positivement à la société et à la culture.</p>
+    </div>
+  </div>
+
+  <div class="valeur-item reverse">
+    <div class="valeur-image">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80" alt="Développement futur">
+    </div>
+    <div class="valeur-text">
+      <h3>Développement Futur</h3>
+      <p>Notre avenir repose sur la créativité, l’impact social et la formation de talents locaux, pour bâtir une chaîne TV reconnue et respectée à l’international.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- === SECTION PROGRAMMES TV === -->
+<section id="programmes" class="valeurs">
+  <h2>📺 Programmes TV</h2>
+  <div class="cards-container">
+    <div class="card-item">
+      <img src="prg.jpeg" alt="Émission Matinale">
+      <div class="card-text">
+        <h3>Émission Matinale</h3>
+        <p>Commencez votre journée avec nos infos et divertissements.</p>
+      </div>
+    </div>
+    <div class="card-item">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80" alt="Talk Show du Soir">
+      <div class="card-text">
+        <h3>Talk Show du Soir</h3>
+        <p>Des débats passionnants et invités prestigieux.</p>
+      </div>
+    </div>
+    <div class="card-item">
+      <img src="https://images.unsplash.com/photo-1551836022-4c4c79ecde51?auto=format&fit=crop&w=1000&q=80" alt="Documentaires Exclusifs">
+      <div class="card-text">
+        <h3>Documentaires Exclusifs</h3>
+        <p>Explorez des sujets fascinants et engageants.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- === SECTION ÉQUIPE === -->
+<section id="equipe" class="piliers">
+  <h2>👥 Notre Équipe</h2>
+  <div class="cards-container">
+    <div class="card-item">
+      <img src="sang.jpeg" alt="Directeur Général">
+      <div class="card-text">
+        <h3>Directeur Général</h3>
+        <p>Leader visionnaire qui guide Bosolo TV vers l’innovation et l’excellence.</p>
+      </div>
+    </div>
+    <div class="card-item">
+      <img src="mmm.jpg" alt="Chef de Production">
+      <div class="card-text">
+        <h3>Chef de Production</h3>
+        <p>Responsable des programmes et de la qualité de chaque émission diffusée.</p>
+      </div>
+    </div>
+    <div class="card-item">
+      <img src="equp.jpeg" alt="Journaliste Principal">
+      <div class="card-text">
+        <h3>Journaliste Principal</h3>
+        <p>Assure des reportages fiables et engageants pour notre audience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- === SECTION REPLAY === -->
+<section id="replay" class="valeurs">
+  <h2>🔁 Replay</h2>
+  <div class="cards-container">
+    <div class="card-item">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80" alt="Replay Matinale">
+      <div class="card-text">
+        <h3>Émission Matinale</h3>
+        <p>Regardez notre émission du matin à tout moment.</p>
+      </div>
+    </div>
+    <div class="card-item">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80" alt="Replay Talk Show">
+      <div class="card-text">
+        <h3>Talk Show du Soir</h3>
+        <p>Revisualisez les débats et interviews marquants.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- === SECTION ACTUALITÉS === -->
+<section id="actualites" class="piliers">
+  <h2>📰 Actualités</h2>
+  <div class="cards-container">
+    <div class="card-item">
+      <img src="actu.jpeg" alt="Actualité 1">
+      <div class="card-text">
+        <h3>Dernières Nouvelles</h3>
+        <p>Restez informé avec nos mises à jour quotidiennes.</p>
+      </div>
+    </div>
+    <div class="card-item">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80" alt="Actualité 2">
+      <div class="card-text">
+        <h3>Événements à Venir</h3>
+        <p>Découvrez les événements majeurs couverts par Bosolo TV.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- === SECTION PARTENAIRES === -->
+<section id="partenaires" class="valeurs">
+  <h2>🤝 Partenaires</h2>
+  <div class="cards-container">
+    <div class="card-item">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80" alt="Partenaire 1">
+      <div class="card-text">
+        <h3>Partenaire Média</h3>
+        <p>Collaboration pour étendre notre couverture et nos projets.</p>
+      </div>
+    </div>
+    <div class="card-item">
+      <img src="tchn.jpg" alt="Partenaire 2">
+      <div class="card-text">
+        <h3>Partenaire Technologique</h3>
+        <p>Apport d’outils numériques pour améliorer nos productions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- === FOOTER EXTRAORDINAIRE AVEC NEWSLETTER === -->
+<footer class="footer-extra">
+  <div class="footer-container">
+    <!-- 1. Liens rapides -->
+    <div class="footer-section">
+      <h3>Liens rapides</h3>
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="Actualités.html">Nos Actualités</a></li>
+        <li><a href="#valeurs">Nos valeurs</a></li>
+        <li><a href="#programmes">Programmes TV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <!-- 2. Navigation de l'entreprise -->
+    <div class="footer-section">
+      <h3>Navigation</h3>
+      <ul>
+        <li><a href="#objectifs">Objectifs</a></li>
+        <li><a href="#piliers">Piliers</a></li>
+        <li><a href="#investigations">Investigations</a></li>
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#avenir">Avenir</a></li>
+      </ul>
+    </div>
+    <!-- 3. Newsletter -->
+    <div class="footer-section">
+      <h3>📧 Newsletter</h3>
+      <p>Recevez toutes les nouveautés et programmes exclusifs de Bosolo TV directement dans votre boîte mail.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Votre email" required>
+        <button type="submit">S'inscrire</button>
+      </form>
+    </div>
+    <!-- 4. Réseaux sociaux de l'entreprise -->
+    <div class="footer-section">
+      <h3>Suivez Bosolo TV</h3>
+      <div class="social-icons">
+        <a href="#" target="_blank"><img src="https://img.icons8.com/color/48/000000/facebook.png"/></a>
+        <a href="#" target="_blank"><img src="https://img.icons8.com/color/48/000000/twitter.png"/></a>
+        <a href="#" target="_blank"><img src="https://img.icons8.com/color/48/000000/instagram-new.png"/></a>
+        <a href="#" target="_blank"><img src="https://img.icons8.com/color/48/000000/youtube-play.png"/></a>
+      </div>
+    </div>
+    <!-- 5. Infos du développeur -->
+    <div class="footer-section">
+      <h3>Développeur</h3>
+      <p>Créé par <strong>Meya</strong>, développeur web et mobile passionné.</p>
+      <img src="sa.jpeg" alt="Photo du développeur" class="dev-photo">
+      <div class="dev-links">
+        <a href="" target="_blank">LinkedIn</a> | 
+        <a href="https://github.com/" target="_blank">GitHub</a> | 
+        <a href="https://www.meya-portfolio.com/" target="_blank">Portfolio</a>
+      </div>
+      <div class="social-icons">
+        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" target="_blank"><i class="fas fa-envelope"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Bosolo TV. Tous droits réservés.</p>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="script.js"></script>
+
+    
+</body>
+</html>
